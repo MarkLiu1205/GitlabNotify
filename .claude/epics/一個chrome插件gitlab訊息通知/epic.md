@@ -4,7 +4,7 @@ status: backlog
 created: 2025-09-03T06:29:35Z
 progress: 0%
 prd: .claude/prds/一個chrome插件gitlab訊息通知.md
-github: [Will be updated when synced to GitHub]
+github: https://github.com/MarkLiu1205/GitlabNotify/issues/1
 ---
 
 # Epic: 一個chrome插件gitlab訊息通知
